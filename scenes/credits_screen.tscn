@@ -1,0 +1,71 @@
+[gd_scene load_steps=5 format=3 uid="uid://6fnf2qmekubm"]
+
+[ext_resource type="Script" uid="uid://uhx1n7eof45a" path="res://scripts/credits_screen.gd" id="1_m2eu1"]
+[ext_resource type="PackedScene" uid="uid://dkwooxhfgfdv8" path="res://scenes/title_screen.tscn" id="2_1amdp"]
+[ext_resource type="FontFile" uid="uid://ohj1mtu1luvk" path="res://scenes/Jersey10-Regular.ttf" id="3_wdjou"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_65ouw"]
+font = ExtResource("3_wdjou")
+font_size = 50
+
+[node name="CreditsScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_m2eu1")
+title_scene = ExtResource("2_1amdp")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0.3019608, 0.1254902, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="Credits" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+text = "Credits"
+label_settings = SubResource("LabelSettings_65ouw")
+horizontal_alignment = 1
+
+[node name="RichTextLabel" type="RichTextLabel" parent="VBoxContainer"]
+layout_mode = 2
+text = "Programming:
+Dexter
+
+Art:
+
+Dexter
+
+Music & Sound:
+Dexter
+"
+fit_content = true
+
+[node name="BackButton" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+text = "Back to Title
+"
+
+[connection signal="pressed" from="VBoxContainer/BackButton" to="." method="_on_back_button_pressed"]

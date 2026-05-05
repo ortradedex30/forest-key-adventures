@@ -1,0 +1,188 @@
+[gd_scene load_steps=19 format=3 uid="uid://bdmgmjkwjpdnb"]
+
+[ext_resource type="PackedScene" uid="uid://dfb5w4s2hvan0" path="res://scenes/Player.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://p6sn0tl7oc4u" path="res://grass.png" id="1_dw26h"]
+[ext_resource type="PackedScene" uid="uid://bhdmlgfdk5p42" path="res://scenes/Enemy.tscn" id="2"]
+[ext_resource type="Script" uid="uid://dx4maymmughts" path="res://scripts/ExitArea.gd" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/Turret.tscn" id="4"]
+[ext_resource type="Texture2D" uid="uid://c5i1q2a6lh38p" path="res://grass background.png" id="grass_bg_tex"]
+[ext_resource type="Texture2D" uid="uid://b2dwfpiqiit2o" path="res://Trees.png" id="tree_tex"]
+
+[sub_resource type="NavigationPolygon" id="2"]
+vertices = PackedVector2Array(0, 0, 1152, 0, 1152, 646, 0, 646)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3)])
+
+[sub_resource type="AtlasTexture" id="at_TreePine"]
+atlas = ExtResource("tree_tex")
+region = Rect2(36, 97, 18, 30)
+
+[sub_resource type="AtlasTexture" id="at_TreeRound"]
+atlas = ExtResource("tree_tex")
+region = Rect2(99, 97, 24, 27)
+
+[sub_resource type="AtlasTexture" id="at_RockLarge"]
+atlas = ExtResource("tree_tex")
+region = Rect2(35, 66, 26, 23)
+
+[sub_resource type="AtlasTexture" id="at_Bush"]
+atlas = ExtResource("tree_tex")
+region = Rect2(66, 100, 27, 20)
+
+[sub_resource type="RectangleShape2D" id="3"]
+size = Vector2(28, 20)
+
+[sub_resource type="RectangleShape2D" id="6"]
+size = Vector2(36, 24)
+
+[sub_resource type="RectangleShape2D" id="4"]
+size = Vector2(30, 18)
+
+[sub_resource type="AtlasTexture" id="at_RockSmall"]
+atlas = ExtResource("tree_tex")
+region = Rect2(11, 42, 16, 17)
+
+[sub_resource type="RectangleShape2D" id="5"]
+size = Vector2(26, 18)
+
+[sub_resource type="RectangleShape2D" id="1"]
+size = Vector2(16, 698)
+
+[node name="Level1" type="Node2D"]
+
+[node name="BaseGrass" type="Sprite2D" parent="."]
+z_index = -100
+position = Vector2(1, 2)
+texture = ExtResource("1_dw26h")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 1152, 648)
+
+[node name="OverlayGrass" type="Sprite2D" parent="."]
+modulate = Color(1, 1, 1, 0.25)
+z_index = -90
+texture_repeat = 2
+position = Vector2(1, 2)
+texture = ExtResource("grass_bg_tex")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 1152, 648)
+
+[node name="NavigationRegion2D" type="NavigationRegion2D" parent="."]
+navigation_polygon = SubResource("2")
+
+[node name="Deco1_TreePine" type="Sprite2D" parent="."]
+z_index = -2
+position = Vector2(180, 360)
+scale = Vector2(2, 2)
+texture = SubResource("at_TreePine")
+
+[node name="Deco2_TreeRound" type="Sprite2D" parent="."]
+z_index = -2
+position = Vector2(980, 330)
+scale = Vector2(2.2, 2.2)
+texture = SubResource("at_TreeRound")
+
+[node name="Deco3_RockLarge" type="Sprite2D" parent="."]
+z_index = -2
+position = Vector2(420, 420)
+scale = Vector2(2, 2)
+texture = SubResource("at_RockLarge")
+
+[node name="Deco4_Bush" type="Sprite2D" parent="."]
+z_index = -2
+position = Vector2(760, 430)
+scale = Vector2(2, 2)
+texture = SubResource("at_Bush")
+
+[node name="Obstacles" type="Node2D" parent="."]
+
+[node name="Obs_TreePine1" type="StaticBody2D" parent="Obstacles"]
+position = Vector2(180, 360)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Obstacles/Obs_TreePine1"]
+position = Vector2(0, 22)
+shape = SubResource("3")
+
+[node name="Obs_TreeRound1" type="StaticBody2D" parent="Obstacles"]
+position = Vector2(980, 330)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Obstacles/Obs_TreeRound1"]
+position = Vector2(0, 22)
+shape = SubResource("3")
+
+[node name="Obs_RockLarge1" type="StaticBody2D" parent="Obstacles"]
+position = Vector2(420, 420)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Obstacles/Obs_RockLarge1"]
+position = Vector2(0, 10)
+shape = SubResource("6")
+
+[node name="Obs_Bush1" type="StaticBody2D" parent="Obstacles"]
+position = Vector2(760, 430)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Obstacles/Obs_Bush1"]
+position = Vector2(0, 12)
+shape = SubResource("4")
+
+[node name="Obs_ExtraRockSmall" type="StaticBody2D" parent="Obstacles"]
+position = Vector2(610, 240)
+
+[node name="Sprite2D" type="Sprite2D" parent="Obstacles/Obs_ExtraRockSmall"]
+z_index = -2
+scale = Vector2(2, 2)
+texture = SubResource("at_RockSmall")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Obstacles/Obs_ExtraRockSmall"]
+position = Vector2(0, 10)
+shape = SubResource("5")
+
+[node name="Obs_ExtraBush" type="StaticBody2D" parent="Obstacles"]
+position = Vector2(540, 500)
+
+[node name="Sprite2D" type="Sprite2D" parent="Obstacles/Obs_ExtraBush"]
+z_index = -2
+scale = Vector2(2.1, 2.1)
+texture = SubResource("at_Bush")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Obstacles/Obs_ExtraBush"]
+position = Vector2(0, 12)
+shape = SubResource("4")
+
+[node name="Obs_ExtraTreePine" type="StaticBody2D" parent="Obstacles"]
+position = Vector2(320, 260)
+
+[node name="Sprite2D" type="Sprite2D" parent="Obstacles/Obs_ExtraTreePine"]
+z_index = -2
+scale = Vector2(2, 2)
+texture = SubResource("at_TreePine")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Obstacles/Obs_ExtraTreePine"]
+position = Vector2(0, 22)
+shape = SubResource("3")
+
+[node name="Player" parent="." instance=ExtResource("1")]
+position = Vector2(40, 260)
+
+[node name="Enemy" parent="." instance=ExtResource("2")]
+position = Vector2(640, 360)
+
+[node name="Enemy2" parent="." instance=ExtResource("2")]
+position = Vector2(820, 140)
+
+[node name="Enemy3" parent="." instance=ExtResource("2")]
+position = Vector2(520, 520)
+
+[node name="Turret1" parent="." instance=ExtResource("4")]
+position = Vector2(980, 260)
+
+[node name="Turret2" parent="." instance=ExtResource("4")]
+position = Vector2(620, 110)
+
+[node name="ExitRight" type="Area2D" parent="."]
+position = Vector2(320, 180)
+script = ExtResource("3")
+next_scene = "res://scenes/Level2.tscn"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ExitRight"]
+position = Vector2(770, 79)
+shape = SubResource("1")

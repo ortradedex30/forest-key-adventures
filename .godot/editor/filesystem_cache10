@@ -1,0 +1,54 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1770500711
+export_presets.cfg::TextFile::-1::1770500705::0::1::::<><><>0<>0<><>::
+grass background.png::CompressedTexture2D::6896630332628018601::1770500705::1770500705::1::::<><><>0<>0<>ce4c0ab1bc404af8130a7859c47a1ea0<>res://.godot/imported/grass background.png-4899fdf924b88c7457eb62d9c8f51ef2.ctex::
+grass.png::CompressedTexture2D::1117945829115042310::1770500705::1770500705::1::::<><><>0<>0<>f7e147876af3a5e06d11a3983844ff19<>res://.godot/imported/grass.png-79cf597cc1adecdff9d12adae9606f9b.ctex::
+Trees.png::CompressedTexture2D::4289058098939223728::1770500705::1770500705::1::::<><><>0<>0<>e56dea9c15e9a567d523b5f32dbf6e66<>res://.godot/imported/Trees.png-da4216266dc7b3097fe3ca96dd2c74f3.ctex::
+::res://audio/::1770500705
+calm_theme.wav::AudioStreamWAV::8759173411464496590::1770500705::1770500705::1::::<><><>0<>0<>23164b03b26b48c955e8c2c8e05747f7<>res://.godot/imported/calm_theme.wav-9e83235218bde1856cd8720e7f8c1659.sample::
+chase_theme.wav::AudioStreamWAV::5773582429956071708::1770500705::1770500705::1::::<><><>0<>0<>ab88358c547d65ee206351e51bebb00e<>res://.godot/imported/chase_theme.wav-15b8f226f18051863129d545300df7d9.sample::
+death_sfx.wav::AudioStreamWAV::9077094093479192519::1770500705::1770500705::1::::<><><>0<>0<>4f2c918518ec9d9360a2ed345d278ce5<>res://.godot/imported/death_sfx.wav-c34c39707a47d352c1ee041a81702b88.sample::
+triumph_sfx.wav::AudioStreamWAV::6112424441853509143::1770500705::1770500705::1::::<><><>0<>0<>866441e79405dfb0e6a7b32a1f660164<>res://.godot/imported/triumph_sfx.wav-f3231739305827e1ea162ea9e31f9780.sample::
+::res://scenes/::1770500705
+credits_screen.tscn::PackedScene::2186975734823102478::1770500705::0::1::::<><><>0<>0<><>::uid://uhx1n7eof45a::::res://scripts/credits_screen.gd<>uid://dkwooxhfgfdv8::::res://scenes/title_screen.tscn<>uid://ohj1mtu1luvk::::res://scenes/Jersey10-Regular.ttf
+death_screen.tscn::PackedScene::5360032954034230966::1770500705::0::1::::<><><>0<>0<><>::uid://knojhpn1460k::::res://scripts/death_screen.gd<>uid://bdmgmjkwjpdnb::::res://scenes/Level1.tscn<>uid://dkwooxhfgfdv8::::res://scenes/title_screen.tscn
+DialogUI.tscn::PackedScene::-1::1770500705::0::1::::<><><>0<>0<><>::res://scripts/DialogUI.gd
+EndingCutscene.tscn::PackedScene::3809728769640261151::1770500705::0::1::::<><><>0<>0<><>::uid://f4dr1ekutgrv::::res://scripts/Cutscene.gd<>uid://6fnf2qmekubm::::res://scenes/credits_screen.tscn
+Enemy.tscn::PackedScene::2884684293082648545::1770500705::0::1::::<><><>0<>0<><>::uid://b06ejsl3ltci2::::res://scripts/Enemy.gd<>uid://dmudxtjn7kgpd::::res://sprites/enemy.png
+ExitAreaTemplate.tscn::PackedScene::-1::1770500705::0::1::::<><><>0<>0<><>::res://scripts/ExitArea.gd
+FailureCutscene.tscn::PackedScene::-1::1770500705::0::1::::<><><>0<>0<><>::res://scripts/Cutscene.gd
+IntroCutscene.tscn::PackedScene::442084510438405423::1770500705::0::1::::<><><>0<>0<><>::uid://f4dr1ekutgrv::::res://scripts/Cutscene.gd
+Jersey10-Regular.ttf::FontFile::997687999362692316::1770500705::1770500705::1::::<><><>0<>0<>70880e7d82e485ee0e1ea81748013708<>res://.godot/imported/Jersey10-Regular.ttf-576d748d8612b111161808cf2f7cb3b4.fontdata::
+KeyItem.tscn::PackedScene::8960643154005592516::1770500705::0::1::::<><><>0<>0<><>::uid://cpfauiqowjhgi::::res://scripts/KeyItem.gd<>uid://c83lkuopqaa1g::::res://sprites/key.png
+Level1.tscn::PackedScene::2622145968309768335::1770500705::0::1::::<><><>0<>0<><>::uid://dfb5w4s2hvan0::::res://scenes/Player.tscn<>uid://p6sn0tl7oc4u::::res://grass.png<>uid://bhdmlgfdk5p42::::res://scenes/Enemy.tscn<>uid://dx4maymmughts::::res://scripts/ExitArea.gd<>res://scenes/Turret.tscn<>uid://c5i1q2a6lh38p::::res://grass background.png<>uid://b2dwfpiqiit2o::::res://Trees.png
+Level2.tscn::PackedScene::7024739717118462555::1770500705::0::1::::<><><>0<>0<><>::uid://dfb5w4s2hvan0::::res://scenes/Player.tscn<>uid://p6sn0tl7oc4u::::res://grass.png<>uid://bxp3hkdneql27::::res://sprites/rain.png<>uid://cxngtrvnddod4::::res://scenes/NPC.tscn<>res://scenes/DialogUI.tscn<>uid://dx4maymmughts::::res://scripts/ExitArea.gd<>uid://c5i1q2a6lh38p::::res://grass background.png<>uid://b2dwfpiqiit2o::::res://Trees.png
+Level3.tscn::PackedScene::3956328545443179372::1770500705::0::1::::<><><>0<>0<><>::uid://dfb5w4s2hvan0::::res://scenes/Player.tscn<>uid://p6sn0tl7oc4u::::res://grass.png<>uid://bhdmlgfdk5p42::::res://scenes/Enemy.tscn<>uid://d0wuqpavr6vrg::::res://scenes/KeyItem.tscn<>res://scenes/Turret.tscn<>uid://lpw8no8h5jue::::res://sprites/Torch.png<>uid://c5i1q2a6lh38p::::res://grass background.png<>uid://b2dwfpiqiit2o::::res://Trees.png
+NPC.tscn::PackedScene::6414420839837164771::1770500705::0::1::::<><><>0<>0<><>::uid://k6amsflxm3tw::::res://scripts/NPC.gd<>uid://deijl5shhlm3x::::res://sprites/npc.png
+Player.tscn::PackedScene::7514132996492996811::1770500705::0::1::::<><><>0<>0<><>::uid://c1tah0gwkdql6::::res://scripts/Player.gd<>uid://dt4s0lp0etus6::::res://sprites/player.png<>res://scenes/FailureCutscene.tscn
+Projectile.tscn::PackedScene::-1::1770500705::0::1::::<><><>0<>0<><>::res://scripts/Projectile.gd
+title_screen.tscn::PackedScene::7907443056148421215::1770500705::0::1::::<><><>0<>0<><>::uid://jf7ihi7ihm7w::::res://scripts/title_screen.gd<>uid://ohj1mtu1luvk::::res://scenes/Jersey10-Regular.ttf<>uid://gkfcj2cfn7hj::::res://scenes/IntroCutscene.tscn<>uid://c83lkuopqaa1g::::res://sprites/key.png<>uid://dacrpodmlrdpf::::res://sprites/extratree.png
+Turret.tscn::PackedScene::-1::1770500705::0::1::::<><><>0<>0<><>::res://scripts/Turret.gd<>res://scenes/Projectile.tscn<>res://sprites/enemy.png
+::res://scripts/::1770500706
+AmbushTrigger.gd::GDScript::2379305769247116937::1770500705::0::1::::<>Area2D<><>0<>0<><>::
+credits_screen.gd::GDScript::1419671170952196728::1770500705::0::1::::<>Control<><>0<>0<><>::
+Cutscene.gd::GDScript::411025054800734727::1770500705::0::1::::<>Control<><>0<>0<><>::
+death_screen.gd::GDScript::729591848689074496::1770500705::0::1::::<>Control<><>0<>0<><>::
+DialogUI.gd::GDScript::1861325054282428314::1770500705::0::1::::<>CanvasLayer<><>0<>0<><>::
+Enemy.gd::GDScript::4205397388836765755::1770500706::0::1::::<>CharacterBody2D<><>0<>0<><>::
+ExitArea.gd::GDScript::8834202293205231908::1770500706::0::1::::<>Area2D<><>0<>0<><>::
+KeyItem.gd::GDScript::5836032072174613848::1770500706::0::1::::<>Area2D<><>0<>0<><>::
+MusicManager.gd::GDScript::8987764122001182881::1770500706::0::1::::<>Node<><>0<>0<><>::
+NPC.gd::GDScript::765906529958390396::1770500706::0::1::::<>Node2D<><>0<>0<><>::
+Player.gd::GDScript::6636988303225173709::1770500706::0::1::::<>CharacterBody2D<><>0<>0<><>::
+Projectile.gd::GDScript::3022493253948080682::1770500706::0::1::::<>Area2D<><>0<>0<><>::
+title_screen.gd::GDScript::643979093119157054::1770500706::0::1::::<>CanvasLayer<><>0<>0<><>::
+Turret.gd::GDScript::8186307856311555579::1770500706::0::1::::<>Node2D<><>0<>0<><>::
+::res://sprites/::1770500706
+backgroundtree.png::CompressedTexture2D::4089247162224831464::1770500706::1770500706::1::::<><><>0<>0<>49d55a989e5acf7d390973a9c0dfd22a<>res://.godot/imported/backgroundtree.png-0919ff85680dbe32c643d5b37a1f0034.ctex::
+enemy.png::CompressedTexture2D::8043039966535715529::1770500706::1770500706::1::::<><><>0<>0<>56992bb377e94583782f461c9d46e450<>res://.godot/imported/enemy.png-03f80dfd1208a1b3024d79304d31759f.ctex::
+extratree.png::CompressedTexture2D::7164450522894938247::1770500706::1770500706::1::::<><><>0<>0<>8ced3e11015588eb5d20af8859135290<>res://.godot/imported/extratree.png-bc43a8f7d80cbec31ef7e80da8d90fec.ctex::
+key.png::CompressedTexture2D::7147562602211602906::1770500706::1770500706::1::::<><><>0<>0<>80be34968af19de93a201700256fed1f<>res://.godot/imported/key.png-a2d709fe99edac93aea180e2d39da8db.ctex::
+npc.png::CompressedTexture2D::7457100148166596263::1770500706::1770500706::1::::<><><>0<>0<>695ecf476e4851902e18e335434f0e4e<>res://.godot/imported/npc.png-799633fb8aaa28d04b96dd2343589742.ctex::
+player.png::CompressedTexture2D::8553855187857990027::1770500706::1770500706::1::::<><><>0<>0<>1b3ec1531e439744919a4a7b1a61ff64<>res://.godot/imported/player.png-f534b8a02ffb80eefc72936296201445.ctex::
+rain.png::CompressedTexture2D::4033442860498100866::1770500706::1770500706::1::::<><><>0<>0<>915d1dbd6097bbb1ab4493270df9fb18<>res://.godot/imported/rain.png-bbe58c656ad809149c21eb47d97e4d56.ctex::
+Torch.png::CompressedTexture2D::804438357309703888::1770500706::1770500706::1::::<><><>0<>0<>b707b37e08cd7a81e1e02d0bfe56299d<>res://.godot/imported/Torch.png-a450919a261c91cc322f11cd418b85bd.ctex::

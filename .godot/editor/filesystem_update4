@@ -1,0 +1,5 @@
+res://scenes/credits_screen.tscn
+res://scenes/title_screen.tscn
+res://scripts/Enemy.gd
+res://scripts/Player.gd
+res://scripts/title_screen.gd

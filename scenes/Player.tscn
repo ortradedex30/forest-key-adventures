@@ -1,0 +1,21 @@
+[gd_scene load_steps=5 format=3 uid="uid://dfb5w4s2hvan0"]
+
+[ext_resource type="Script" uid="uid://c1tah0gwkdql6" path="res://scripts/Player.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dt4s0lp0etus6" path="res://sprites/player.png" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/FailureCutscene.tscn" id="2_3li8b"]
+
+[sub_resource type="CapsuleShape2D" id="1"]
+radius = 5.0
+height = 10.0
+
+[node name="Player" type="CharacterBody2D" groups=["Player"]]
+position = Vector2(160, 160)
+script = ExtResource("1")
+death_screen_scene = ExtResource("2_3li8b")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("1")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(2, 2)
+texture = ExtResource("2")

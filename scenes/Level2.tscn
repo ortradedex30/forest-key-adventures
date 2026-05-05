@@ -1,0 +1,199 @@
+[gd_scene load_steps=21 format=3 uid="uid://c7c3o37r1hgvb"]
+
+[ext_resource type="PackedScene" uid="uid://dfb5w4s2hvan0" path="res://scenes/Player.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://p6sn0tl7oc4u" path="res://grass.png" id="1_qe5b6"]
+[ext_resource type="Texture2D" uid="uid://bxp3hkdneql27" path="res://sprites/rain.png" id="1_xpq2v"]
+[ext_resource type="PackedScene" uid="uid://cxngtrvnddod4" path="res://scenes/NPC.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/DialogUI.tscn" id="3"]
+[ext_resource type="Script" uid="uid://dx4maymmughts" path="res://scripts/ExitArea.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://c5i1q2a6lh38p" path="res://grass background.png" id="grass_bg_tex"]
+[ext_resource type="Texture2D" uid="uid://b2dwfpiqiit2o" path="res://Trees.png" id="tree_tex"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_0jmjk"]
+particle_flag_disable_z = true
+emission_shape = 3
+emission_box_extents = Vector3(1200, 10, 1)
+direction = Vector3(0, 1, 0)
+spread = 8.0
+initial_velocity_min = 0.59999996
+initial_velocity_max = 600.0
+gravity = Vector3(0, 3, 0)
+
+[sub_resource type="NavigationPolygon" id="2"]
+vertices = PackedVector2Array(0, 0, 1152, 0, 1152, 646, 0, 646)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3)])
+
+[sub_resource type="AtlasTexture" id="at_TreeRound"]
+atlas = ExtResource("tree_tex")
+region = Rect2(99, 97, 24, 27)
+
+[sub_resource type="AtlasTexture" id="at_TreePine"]
+atlas = ExtResource("tree_tex")
+region = Rect2(36, 97, 18, 30)
+
+[sub_resource type="AtlasTexture" id="at_RockSmall"]
+atlas = ExtResource("tree_tex")
+region = Rect2(11, 42, 16, 17)
+
+[sub_resource type="AtlasTexture" id="at_Bush"]
+atlas = ExtResource("tree_tex")
+region = Rect2(66, 100, 27, 20)
+
+[sub_resource type="AtlasTexture" id="at_RockLarge"]
+atlas = ExtResource("tree_tex")
+region = Rect2(35, 66, 26, 23)
+
+[sub_resource type="RectangleShape2D" id="10"]
+size = Vector2(28, 20)
+
+[sub_resource type="RectangleShape2D" id="12"]
+size = Vector2(26, 18)
+
+[sub_resource type="RectangleShape2D" id="11"]
+size = Vector2(30, 18)
+
+[sub_resource type="RectangleShape2D" id="13"]
+size = Vector2(36, 24)
+
+[sub_resource type="RectangleShape2D" id="1"]
+size = Vector2(16, 607)
+
+[node name="Level2" type="Node2D"]
+
+[node name="Rain" type="GPUParticles2D" parent="."]
+z_index = 100
+position = Vector2(477, -3)
+amount = 800
+texture = ExtResource("1_xpq2v")
+lifetime = 13.01
+process_material = SubResource("ParticleProcessMaterial_0jmjk")
+
+[node name="BaseGrass" type="Sprite2D" parent="."]
+z_index = -100
+position = Vector2(1, 2)
+texture = ExtResource("1_qe5b6")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 1152, 648)
+
+[node name="OverlayGrass" type="Sprite2D" parent="."]
+modulate = Color(1, 1, 1, 0.25)
+z_index = -90
+texture_repeat = 2
+position = Vector2(1, 2)
+texture = ExtResource("grass_bg_tex")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 1152, 648)
+
+[node name="NavigationRegion2D" type="NavigationRegion2D" parent="."]
+navigation_polygon = SubResource("2")
+
+[node name="Deco1_TreeRound" type="Sprite2D" parent="."]
+z_index = -2
+position = Vector2(140, 320)
+scale = Vector2(2.1, 2.1)
+texture = SubResource("at_TreeRound")
+
+[node name="Deco2_TreePine" type="Sprite2D" parent="."]
+z_index = -2
+position = Vector2(1020, 380)
+scale = Vector2(2.2, 2.2)
+texture = SubResource("at_TreePine")
+
+[node name="Deco3_RockSmall" type="Sprite2D" parent="."]
+z_index = -2
+position = Vector2(520, 450)
+scale = Vector2(2, 2)
+texture = SubResource("at_RockSmall")
+
+[node name="Deco4_Bush" type="Sprite2D" parent="."]
+z_index = -2
+position = Vector2(690, 420)
+scale = Vector2(2.1, 2.1)
+texture = SubResource("at_Bush")
+
+[node name="Deco5_RockLarge" type="Sprite2D" parent="."]
+z_index = -2
+position = Vector2(860, 460)
+scale = Vector2(2, 2)
+texture = SubResource("at_RockLarge")
+
+[node name="Obstacles" type="Node2D" parent="."]
+position = Vector2(0, 1)
+
+[node name="Obs_TreeRound1" type="StaticBody2D" parent="Obstacles"]
+position = Vector2(140, 320)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Obstacles/Obs_TreeRound1"]
+position = Vector2(0, 22)
+shape = SubResource("10")
+
+[node name="Obs_TreePine1" type="StaticBody2D" parent="Obstacles"]
+position = Vector2(1020, 380)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Obstacles/Obs_TreePine1"]
+position = Vector2(0, 22)
+shape = SubResource("10")
+
+[node name="Obs_RockSmall1" type="StaticBody2D" parent="Obstacles"]
+position = Vector2(520, 450)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Obstacles/Obs_RockSmall1"]
+position = Vector2(0, 10)
+shape = SubResource("12")
+
+[node name="Obs_Bush1" type="StaticBody2D" parent="Obstacles"]
+position = Vector2(690, 420)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Obstacles/Obs_Bush1"]
+position = Vector2(0, 12)
+shape = SubResource("11")
+
+[node name="Obs_RockLarge1" type="StaticBody2D" parent="Obstacles"]
+position = Vector2(860, 460)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Obstacles/Obs_RockLarge1"]
+position = Vector2(0, 10)
+shape = SubResource("13")
+
+[node name="Obs_ExtraRockLarge" type="StaticBody2D" parent="Obstacles"]
+position = Vector2(600, 260)
+
+[node name="Sprite2D" type="Sprite2D" parent="Obstacles/Obs_ExtraRockLarge"]
+z_index = -2
+scale = Vector2(2, 2)
+texture = SubResource("at_RockLarge")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Obstacles/Obs_ExtraRockLarge"]
+position = Vector2(0, 10)
+shape = SubResource("13")
+
+[node name="Obs_ExtraBush" type="StaticBody2D" parent="Obstacles"]
+position = Vector2(360, 120)
+
+[node name="Sprite2D" type="Sprite2D" parent="Obstacles/Obs_ExtraBush"]
+z_index = -2
+scale = Vector2(2, 2)
+texture = SubResource("at_Bush")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Obstacles/Obs_ExtraBush"]
+position = Vector2(0, 12)
+shape = SubResource("11")
+
+[node name="Player" parent="." instance=ExtResource("1")]
+position = Vector2(40, 260)
+
+[node name="NPC" parent="." instance=ExtResource("2")]
+position = Vector2(501, 281)
+
+[node name="DialogUI" parent="." instance=ExtResource("3")]
+
+[node name="ExitRight" type="Area2D" parent="."]
+position = Vector2(354, 177)
+script = ExtResource("4")
+next_scene = "res://scenes/Level3.tscn"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ExitRight"]
+position = Vector2(740, 129.5)
+shape = SubResource("1")

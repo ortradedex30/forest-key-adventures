@@ -1,0 +1,17 @@
+res://scenes/credits_screen.tscn::be5997edb336b3080a93a871b42688e6::1770501276::res://.godot/exported/133200997/export-027fdc25cc10591bbf2918ec8428eb49-credits_screen.scn
+res://scenes/death_screen.tscn::ef5efac9ab63596b943e6e3c17c6b599::1770500705::res://.godot/exported/133200997/export-da697a7ce36191eb82c84ca9320d9702-death_screen.scn
+res://scenes/DialogUI.tscn::ea07f7547963c290d142bf68feda311a::1770500705::res://.godot/exported/133200997/export-465c106400f3eb6465e9e8b7925da2f1-DialogUI.scn
+res://scenes/EndingCutscene.tscn::6c704193f17c069acf511fc4cce2e42f::1770500705::res://.godot/exported/133200997/export-5a9cbd54eb8adebd6e898b5576eb810f-EndingCutscene.scn
+res://scenes/Enemy.tscn::2e7f50629d3beddc2a694222160401b3::1770500705::res://.godot/exported/133200997/export-e8b868f745946f74f22434b9ddd0af8d-Enemy.scn
+res://scenes/ExitAreaTemplate.tscn::63f1e69c74e5925c44ff420d3af33606::1770500705::res://.godot/exported/133200997/export-0a3f2ed80b2414ab216d180902d64695-ExitAreaTemplate.scn
+res://scenes/FailureCutscene.tscn::fd6012e474c7d52bed21713eb6b53b32::1770500705::res://.godot/exported/133200997/export-2208f15297a73efcd96da3d7c0b137be-FailureCutscene.scn
+res://scenes/IntroCutscene.tscn::26fc6f07a0dc5732f3d43617ac6f9e9e::1770500705::res://.godot/exported/133200997/export-0c3ea229e4957af0cf15b2b953c22c12-IntroCutscene.scn
+res://scenes/KeyItem.tscn::e60a296b0e41ca6b04858597916b998c::1770500705::res://.godot/exported/133200997/export-e35ff9ed6f6ec536e5168c7461b3006c-KeyItem.scn
+res://scenes/Level1.tscn::e1bdd14b8146bac34c3a7693b06bdc2f::1770500705::res://.godot/exported/133200997/export-deabe38036185c247ba87cb4424f16cd-Level1.scn
+res://scenes/Level2.tscn::2ab5f394a4dd7de53e8a68424433dc01::1770500705::res://.godot/exported/133200997/export-7b3af7b463b59dc03765a799a58ba18e-Level2.scn
+res://scenes/Level3.tscn::31c8ee25bd99fe99f57846fba61f364d::1770500705::res://.godot/exported/133200997/export-f846f0e5200a46caf756f80ffc085d28-Level3.scn
+res://scenes/NPC.tscn::ffb6f1fc89efc43a73eee4eb971a0a6d::1770500705::res://.godot/exported/133200997/export-841c45c8b89ecab87b8904dd1c56ed7e-NPC.scn
+res://scenes/Player.tscn::9da532235963a57c223c3027e3717f51::1770500705::res://.godot/exported/133200997/export-e8220e74d1354b9e6b168b513689419c-Player.scn
+res://scenes/Projectile.tscn::0cc7f6136ed3b2f1b6e6e60003506fa5::1770500705::res://.godot/exported/133200997/export-a7aac28efb4a523f73f1a023aa5edacd-Projectile.scn
+res://scenes/title_screen.tscn::180d9a541885f9cd6be338c0b9a11ce1::1770505261::res://.godot/exported/133200997/export-c315eff7b5f8a8ce1d6c4c72650ddc19-title_screen.scn
+res://scenes/Turret.tscn::c128fb4884a2905fa6f3e7928554e799::1770500705::res://.godot/exported/133200997/export-c131d44d6d0f6ea407acfe42e438221e-Turret.scn
